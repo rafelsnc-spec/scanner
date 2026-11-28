@@ -1,0 +1,11 @@
+COME OTTENERE L'APK (senza installare nulla)
+1. Crea un account gratuito su github.com e un nuovo repository (anche privato).
+2. Carica il CONTENUTO di questa cartella (compresa la cartella nascosta .github)
+   con "Add file > Upload files" e conferma con "Commit".
+3. Vai nella scheda "Actions": parte da solo "Build APK" (2-4 minuti).
+4. Apri l'esecuzione completata e scarica "ScanDoc-apk" in fondo alla pagina (e' uno zip con app-debug.apk).
+5. Copia app-debug.apk sul telefono e aprilo; consenti "installa da origini sconosciute".
+
+ALTERNATIVA: apri la cartella con Android Studio > Build > Build APK(s).
+
+NOTE: richiede Android 10+ con Google Play Services. I PDF si salvano in Download/ScanDoc.
